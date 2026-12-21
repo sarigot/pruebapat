@@ -1,0 +1,62 @@
+Geometry [Custom RenderTarget]:  1280*720 
+ -- ElapsedTime: 51.673800ms (0.051674 seconds) 
+ -- Frames: 30 
+ -- Average Results: 1.722460ms  
+ -- Min: 1.567110ms  
+ -- Max: 1.813460ms  
+ -- 50%: 1.732410ms  
+ -- 70%: 1.764540ms  
+ -- 90%: 1.776140ms
+
+Memory Bandwidth [Custom RenderTarget]:  1280*720 
+ -- ElapsedTime: 196.620920ms (0.196621 seconds) 
+ -- Frames: 30 
+ -- Average Results: 6.554031ms  
+ -- Min: 5.921400ms  
+ -- Max: 15.943290ms  
+ -- 50%: 6.017520ms  
+ -- 70%: 6.054560ms  
+ -- 90%: 6.459890ms
+
+Shader Processing [Custom RenderTarget]:  1280*720 
+ -- ElapsedTime: 713.945890ms (0.713946 seconds) 
+ -- Frames: 30 
+ -- Average Results: 23.798196ms  
+ -- Min: 22.991320ms  
+ -- Max: 41.985110ms  
+ -- 50%: 22.991600ms  
+ -- 70%: 22.995000ms  
+ -- 90%: 23.106640ms
+
+Geometry [Player RenderTarget] :  1366*768 
+ -- ElapsedTime: 72.599520ms (0.072600 seconds) 
+ -- Frames: 30 
+ -- Average Results: 2.419984ms  
+ -- Min: 0.003720ms  
+ -- Max: 3.792120ms  
+ -- 50%: 2.107440ms  
+ -- 70%: 3.209870ms  
+ -- 90%: 3.742730ms
+
+Memory Bandwidth [Player RenderTarget] :  1366*768 
+ -- ElapsedTime: 249.699540ms (0.249700 seconds) 
+ -- Frames: 30 
+ -- Average Results: 8.323318ms  
+ -- Min: 6.749920ms  
+ -- Max: 22.784160ms  
+ -- 50%: 6.852240ms  
+ -- 70%: 6.899730ms  
+ -- 90%: 10.597520ms
+
+Shader Processing [Player RenderTarget] :  1366*768 
+ -- ElapsedTime: 795.733070ms (0.795733 seconds) 
+ -- Frames: 30 
+ -- Average Results: 26.524436ms  
+ -- Min: 26.196480ms  
+ -- Max: 34.910220ms  
+ -- 50%: 26.196800ms  
+ -- 70%: 26.197160ms  
+ -- 90%: 26.201680ms
+
+Total Elapsed Time:2784ms 
+

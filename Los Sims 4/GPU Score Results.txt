@@ -1,0 +1,13 @@
+Score Results  
+ -- Adjusted Final Score 52.851008  
+ -- Recommended Quality: LowMed  
+ -- MinScore Ultra: 1.000000  
+ -- MinScore High: 2.000000  
+ -- MinScore Med: 3.000000  
+ -- MinScore LowMed: 9.000000  
+ -- Normalized [CUSTOM render target] Geometry Score : 6.889840  
+ -- Normalized [CUSTOM render target] Memory Bandwidth Score : 13.108061  
+ -- Normalized [CUSTOM render target] Shader Processing Score : 23.798196  
+ -- Normalized [PLAYER render target] Geometry Score : 9.679936  
+ -- Normalized [PLAYER render target] Memory Bandwidth Score : 16.646636  
+ -- Normalized [PLAYER render target] Shader Processing Score : 26.524436
